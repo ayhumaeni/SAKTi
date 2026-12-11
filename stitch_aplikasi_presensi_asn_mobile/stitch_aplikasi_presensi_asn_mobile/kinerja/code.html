@@ -1,0 +1,314 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kinerja — SAKTI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#1C8AE3',
+        'brand-green': '#27B85C',
+        'brand-amber': '#FAA700',
+        'brand-red': '#EE3E38',
+        'light-primary': '#1170E9',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1170E9',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006D34',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C4FFCC',
+        'light-on-secondary-container': '#003918',
+        'light-tertiary': '#853B00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFE4D6',
+        'light-on-tertiary-container': '#532200',
+        'light-error': '#B81F15',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD5',
+        'light-on-error-container': '#690001',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDCC3',
+        'light-on-warning-container': '#2F1500',
+        'light-background': '#F4F6FA',
+        'light-on-background': '#191C21',
+        'light-surface': '#F4F6FA',
+        'light-surface-dim': '#D8DAE2',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FB',
+        'light-surface-container': '#ECEDF6',
+        'light-surface-container-high': '#E6E8F0',
+        'light-surface-container-highest': '#E1E2EA',
+        'light-on-surface': '#191C21',
+        'light-surface-variant': '#DDE2F0',
+        'light-on-surface-variant': '#414752',
+        'light-outline': '#727783',
+        'light-outline-variant': '#C1C6D4',
+        'light-inverse-surface': '#2E3037',
+        'light-inverse-on-surface': '#EFF0F9',
+        'light-inverse-primary': '#A8C8FF',
+        'dark-primary': '#A8C8FF',
+        'dark-on-primary': '#003062',
+        'dark-primary-container': '#1170E9',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#74DC8E',
+        'dark-on-secondary': '#003918',
+        'dark-secondary-container': '#005226',
+        'dark-on-secondary-container': '#D5FFD8',
+        'dark-tertiary': '#FFB68C',
+        'dark-on-tertiary': '#532200',
+        'dark-tertiary-container': '#753400',
+        'dark-on-tertiary-container': '#FFE4D6',
+        'dark-error': '#FFB4A8',
+        'dark-on-error': '#690001',
+        'dark-error-container': '#930001',
+        'dark-on-error-container': '#FFDAD5',
+        'dark-warning': '#FFB77D',
+        'dark-on-warning': '#4D2600',
+        'dark-warning-container': '#6E3900',
+        'dark-on-warning-container': '#FFDCC3',
+        'dark-background': '#101319',
+        'dark-on-background': '#E1E2EA',
+        'dark-surface': '#101319',
+        'dark-surface-dim': '#101319',
+        'dark-surface-bright': '#363940',
+        'dark-surface-container-lowest': '#0B0E14',
+        'dark-surface-container-low': '#191C21',
+        'dark-surface-container': '#1D2026',
+        'dark-surface-container-high': '#272A30',
+        'dark-surface-container-highest': '#32353B',
+        'dark-on-surface': '#E1E2EA',
+        'dark-surface-variant': '#414752',
+        'dark-on-surface-variant': '#C1C6D4',
+        'dark-outline': '#8B919E',
+        'dark-outline-variant': '#414752',
+        'dark-inverse-surface': '#E1E2EA',
+        'dark-inverse-on-surface': '#2E3037',
+        'dark-inverse-primary': '#005EB4',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-light-surface flex flex-col justify-between pb-24 relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <div>
+      <!-- Blue Header -->
+      <header class="bg-brand-blue text-light-on-primary-container px-gutter-lg py-gutter-md sticky top-0 z-20">
+        <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary-container">Kinerja</h1>
+      </header>
+
+      <!-- Tabs: Output Kerja & Validasi Kerja -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+        <div role="tablist" aria-label="Menu Kinerja" class="grid grid-cols-2 bg-light-surface-container-lowest border-b border-light-outline-variant">
+          <button role="tab" id="tab-output" aria-selected="true" aria-controls="panel-output" tabindex="0" onclick="switchKinerjaTab(&#39;output&#39;)" class="py-gutter-md px-gutter-lg text-center border-b-2 border-brand-blue text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Output Kerja</span>
+          </button>
+          <button role="tab" id="tab-validasi" aria-selected="false" aria-controls="panel-validasi" tabindex="-1" onclick="switchKinerjaTab(&#39;validasi&#39;)" class="py-gutter-md px-gutter-lg text-center border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Validasi Kerja</span>
+          </button>
+        </div>
+
+        <!-- Panel Output Kerja -->
+        <main id="panel-output" role="tabpanel" aria-labelledby="tab-output" tabindex="0" class="px-gutter-lg pt-gutter-lg flex flex-col gap-gutter-md">
+          <!-- Filter Tahun & Bulan -->
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <div class="relative">
+              <select aria-label="Pilih Tahun" class="w-full appearance-none bg-light-surface-container-lowest text-light-on-surface rounded-DEFAULT px-gutter-md py-gutter-md shadow-sm border border-transparent focus:border-brand-blue text-body-md font-medium bg-none">
+                <option selected>Pilih Tahun</option>
+                <option>2026</option>
+                <option>2025</option>
+              </select>
+              <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant absolute right-gutter-sm top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">arrow_drop_down</span>
+            </div>
+            <div class="relative">
+              <select aria-label="Pilih Bulan" class="w-full appearance-none bg-light-surface-container-lowest text-light-on-surface rounded-DEFAULT px-gutter-md py-gutter-md shadow-sm border border-transparent focus:border-brand-blue text-body-md font-medium bg-none">
+                <option selected>Pilih Bulan</option>
+                <option>Juli</option>
+                <option>Desember</option>
+              </select>
+              <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant absolute right-gutter-sm top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">arrow_drop_down</span>
+            </div>
+          </div>
+
+          <!-- Kinerja List -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">07 Juli 2026</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Testing aplikasi sakti</p>
+            <div>
+              <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-lg py-gutter-xs rounded-full bg-brand-green text-light-on-secondary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Diverifikasi</span>
+              </span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">09 Juli 2026</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">tes 9 juli</p>
+            <div>
+              <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-lg py-gutter-xs rounded-full bg-brand-green text-light-on-secondary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Diverifikasi</span>
+              </span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">23 Juli 2026</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">tes kinerja</p>
+            <div>
+              <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-lg py-gutter-xs rounded-full bg-brand-green text-light-on-secondary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Diverifikasi</span>
+              </span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">27 Juli 2026</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Input evidance PEKPPP</p>
+            <div>
+              <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-lg py-gutter-xs rounded-full bg-brand-green text-light-on-secondary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Diverifikasi</span>
+              </span>
+            </div>
+          </article>
+        </main>
+
+        <!-- Panel Validasi Kerja -->
+        <div id="panel-validasi" role="tabpanel" aria-labelledby="tab-validasi" tabindex="0" hidden class="px-gutter-lg pt-gutter-xl text-center">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Tidak ada data validasi kerja bawahan pada periode ini.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Action Button -->
+    <div class="fixed bottom-20 right-gutter-lg z-30">
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-brand-blue text-light-on-primary-container shadow-lg hover:bg-brand-blue/90 transition-colors duration-state-change">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Tambah Output Kerja</span>
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">add_box</span>
+      </button>
+    </div>
+
+    <!-- Bottom Navigation Bar (5 Tabs) -->
+    <nav aria-label="Navigasi Utama" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-sm z-30">
+      <div class="grid grid-cols-5 items-center">
+        <a href="#beranda" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Beranda</span>
+        </a>
+        <a href="#kinerja" aria-current="page" class="flex flex-col items-center gap-gutter-xs text-brand-blue">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">assignment</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Kinerja</span>
+        </a>
+        <a href="#news" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">newspaper</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">News</span>
+        </a>
+        <a href="#penilaian" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">track_changes</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Penilaian</span>
+        </a>
+        <a href="#profil" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Profil</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    function switchKinerjaTab(tab) {
+      const outTab = document.getElementById('tab-output');
+      const valTab = document.getElementById('tab-validasi');
+      const outPanel = document.getElementById('panel-output');
+      const valPanel = document.getElementById('panel-validasi');
+      if (tab === 'output') {
+        outTab.setAttribute('aria-selected', 'true');
+        outTab.classList.add('border-brand-blue', 'text-light-on-surface');
+        outTab.classList.remove('border-transparent', 'text-light-on-surface-variant');
+        valTab.setAttribute('aria-selected', 'false');
+        valTab.classList.remove('border-brand-blue', 'text-light-on-surface');
+        valTab.classList.add('border-transparent', 'text-light-on-surface-variant');
+        outPanel.hidden = false;
+        valPanel.hidden = true;
+      } else {
+        valTab.setAttribute('aria-selected', 'true');
+        valTab.classList.add('border-brand-blue', 'text-light-on-surface');
+        valTab.classList.remove('border-transparent', 'text-light-on-surface-variant');
+        outTab.setAttribute('aria-selected', 'false');
+        outTab.classList.remove('border-brand-blue', 'text-light-on-surface');
+        outTab.classList.add('border-transparent', 'text-light-on-surface-variant');
+        valPanel.hidden = false;
+        outPanel.hidden = true;
+      }
+    }
+  </script>
+
+
+</body></html>

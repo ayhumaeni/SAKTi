@@ -1,0 +1,20 @@
+# Exclude large archive, document, spreadsheet, video, and build/temp artifacts
+*.zip
+*.pdf
+*.pptx
+*.ppt
+*.xlsx
+*.mp4
+*.webm
+*.mov
+
+# Ignore unrelated folders and nested clone
+video/
+SAKTi/
+scripts/.export_tmp/
+node_modules/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini

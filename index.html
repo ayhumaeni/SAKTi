@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="id" class="snap-enabled">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tutorial SAKTI — Panduan Penggunaan Aplikasi Presensi ASN</title>
+  <meta name="description"
+    content="Slide presentasi web paralaks interaktif Sosialisasi Penggunaan Aplikasi SAKTI (Sistem Absensi, Kinerja dan Tunjangan Terintegrasi) — 8 s.d 9 Desember 2026." />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231170E9'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='white'%3ES%3C/text%3E%3C/svg%3E" />
+
+  <!-- Typography & Material Symbols matching SAKTI Design System -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Red+Hat+Mono:wght@500;600&family=Red+Hat+Text:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="scrollProgress"></div>
+  </div>
+
+  <!-- Top Presentation Header -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a href="#slide-1" class="brand" aria-label="SAKTI Tutorial Beranda">
+        <span class="brand-badge">
+          <span class="material-symbols-outlined" aria-hidden="true">fingerprint</span>
+        </span>
+        <span class="brand-text">
+          <strong>SAKTI</strong>
+          <small>Tutorial Presensi ASN</small>
+        </span>
+      </a>
+
+      <div class="topbar-center">
+        <span class="current-slide-pill" id="currentSlidePill">01 · Sosialisasi Aplikasi SAKTI</span>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="chip-btn" id="snapToggleBtn" title="Aktifkan/nonaktifkan scroll snap per slide"
+          aria-pressed="true">
+          <span class="material-symbols-outlined" aria-hidden="true">view_carousel</span>
+          <span class="chip-label">Mode Slide</span>
+        </button>
+        <button type="button" class="chip-btn" id="fullscreenBtn" title="Tampilkan layar penuh (Tekan F)"
+          aria-pressed="false">
+          <span class="material-symbols-outlined" aria-hidden="true">fullscreen</span>
+          <span class="chip-label">Layar Penuh</span>
+        </button>
+        <button type="button" class="chip-btn chip-btn-primary" id="menuToggleBtn" aria-expanded="false"
+          aria-controls="slideDrawer">
+          <span class="material-symbols-outlined" aria-hidden="true">menu_book</span>
+          <span class="chip-label">Daftar Materi</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide Table of Contents Drawer -->
+  <aside class="slide-drawer" id="slideDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <p class="drawer-eyebrow">Navigasi Cepat</p>
+        <h2>Daftar Slide Tutorial</h2>
+      </div>
+      <button type="button" class="icon-btn" id="menuCloseBtn" aria-label="Tutup daftar materi">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <nav class="drawer-list" aria-label="Daftar seluruh slide">
+      <a href="#slide-1" class="drawer-item is-active" data-slide-link="0"><span>01</span>
+        <div><strong>Sosialisasi Aplikasi SAKTI</strong><small>8 s.d 9 Desember 2026 · Kab. Serang</small></div>
+      </a>
+      <a href="#slide-2" class="drawer-item" data-slide-link="1"><span>02</span>
+        <div><strong>Pengenalan SAKTI</strong><small>Ringkasan modul &amp; alur utama</small></div>
+      </a>
+      <a href="#slide-3" class="drawer-item" data-slide-link="2"><span>03</span>
+        <div><strong>Unduh di Play Store</strong><small>Cari &amp; instal aplikasi SAKTI di Android</small></div>
+      </a>
+      <a href="#slide-4" class="drawer-item" data-slide-link="3"><span>04</span>
+        <div><strong>Login Akun ASN</strong><small>Masuk menggunakan akun SIKKASEP</small></div>
+      </a>
+      <a href="#slide-5" class="drawer-item" data-slide-link="4"><span>05</span>
+        <div><strong>Presensi Masuk dan Verifikasi Wajah</strong><small>Absen masuk, deteksi wajah, absen pulang</small>
+        </div>
+      </a>
+      <a href="#slide-6" class="drawer-item" data-slide-link="5"><span>06</span>
+        <div><strong>Metode Alternatif Presensi</strong><small>Pilih metode &amp; kamera selfie</small></div>
+      </a>
+      <a href="#slide-7" class="drawer-item" data-slide-link="6"><span>07</span>
+        <div><strong>Pengajuan Dinas Luar</strong><small>Daftar DL, upload SP &amp; selfie DL pagi/sore</small></div>
+      </a>
+      <a href="#slide-8" class="drawer-item" data-slide-link="7"><span>08</span>
+        <div><strong>Berita &amp; Informasi (News)</strong><small>Pengumuman &amp; kanal resmi BKPSDM</small></div>
+      </a>
+      <a href="#slide-9" class="drawer-item" data-slide-link="8"><span>09</span>
+        <div><strong>Pengajuan Cuti</strong><small>Cek sisa cuti &amp; persetujuan pejabat</small></div>
+      </a>
+      <a href="#slide-10" class="drawer-item" data-slide-link="9"><span>10</span>
+        <div><strong>Kinerja &amp; Output Harian</strong><small>Input aktivitas harian &amp; validasi atasan</small>
+        </div>
+      </a>
+      <a href="#slide-11" class="drawer-item" data-slide-link="10"><span>11</span>
+        <div><strong>Penilaian 360° BerAKHLAK</strong><small>Penilaian perilaku kerja antar rekan</small></div>
+      </a>
+      <a href="#slide-12" class="drawer-item" data-slide-link="11"><span>12</span>
+        <div><strong>Profil, TPP &amp; Rekap Presensi</strong><small>Estimasi tunjangan &amp; kalender kehadiran</small>
+        </div>
+      </a>
+      <a href="#slide-13" class="drawer-item" data-slide-link="12"><span>13</span>
+        <div><strong>Terima Kasih</strong><small>Penutup &amp; pusat bantuan SAKTI</small></div>
+      </a>
+    </nav>
+  </aside>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <!-- Right Side Slide Dot Rail -->
+  <nav class="dot-rail" aria-label="Indikator slide">
+    <a href="#slide-1" class="dot-item is-active" data-slide-dot="0" data-label="01 · Sosialisasi SAKTI"><span
+        class="dot"></span></a>
+    <a href="#slide-2" class="dot-item" data-slide-dot="1" data-label="02 · Pengenalan"><span class="dot"></span></a>
+    <a href="#slide-3" class="dot-item" data-slide-dot="2" data-label="03 · Play Store"><span class="dot"></span></a>
+    <a href="#slide-4" class="dot-item" data-slide-dot="3" data-label="04 · Login SIKKASEP"><span
+        class="dot"></span></a>
+    <a href="#slide-5" class="dot-item" data-slide-dot="4" data-label="05 · Presensi Masuk &amp; Wajah"><span
+        class="dot"></span></a>
+    <a href="#slide-6" class="dot-item" data-slide-dot="5" data-label="06 · Metode Alternatif"><span
+        class="dot"></span></a>
+    <a href="#slide-7" class="dot-item" data-slide-dot="6" data-label="07 · Dinas Luar"><span class="dot"></span></a>
+    <a href="#slide-8" class="dot-item" data-slide-dot="7" data-label="08 · Berita &amp; News"><span
+        class="dot"></span></a>
+    <a href="#slide-9" class="dot-item" data-slide-dot="8" data-label="09 · Cuti"><span class="dot"></span></a>
+    <a href="#slide-10" class="dot-item" data-slide-dot="9" data-label="10 · Kinerja"><span class="dot"></span></a>
+    <a href="#slide-11" class="dot-item" data-slide-dot="10" data-label="11 · Penilaian 360°"><span
+        class="dot"></span></a>
+    <a href="#slide-12" class="dot-item" data-slide-dot="11" data-label="12 · Profil &amp; TPP"><span
+        class="dot"></span></a>
+    <a href="#slide-13" class="dot-item" data-slide-dot="12" data-label="13 · Terima Kasih"><span
+        class="dot"></span></a>
+  </nav>
+
+  <!-- Bottom Floating Deck Controls -->
+  <div class="deck-controls" role="region" aria-label="Kontrol navigasi slide">
+    <button type="button" class="deck-btn" id="prevSlideBtn" aria-label="Slide sebelumnya">
+      <span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span>
+      <span>Sebelumnya</span>
+    </button>
+    <div class="deck-counter" id="deckCounter">01 / 13</div>
+    <button type="button" class="deck-btn deck-btn-next" id="nextSlideBtn" aria-label="Slide berikutnya">
+      <span>Berikutnya</span>
+      <span class="material-symbols-outlined" aria-hidden="true">arrow_downward</span>
+    </button>
+    <span class="kbd-hint" title="Gunakan tombol panah atas/bawah atau scroll mouse">↑ ↓ / Scroll</span>
+  </div>
+
+  <!-- Fullscreen Stitch UI Modal -->
+  <div class="preview-modal" id="previewModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modalTitle">
+    <div class="preview-modal-card">
+      <div class="preview-modal-head">
+        <div>
+          <span class="modal-badge">UI Stitch Interaktif</span>
+          <h3 id="modalTitle">Pratinjau Layar Aplikasi</h3>
+        </div>
+        <button type="button" class="icon-btn" id="modalCloseBtn" aria-label="Tutup pratinjau">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="preview-modal-body">
+        <iframe id="modalIframe" title="Pratinjau Layar SAKTI" src="about:blank"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Parallax Deck -->
+  <main id="deck">
+
+    <!-- SLIDE 1: ANIMATED EVENT BACKDROP (SOSIALISASI SAKTI) -->
+    <section class="slide slide-hero slide-welcome is-visible" id="slide-1" data-slide="0"
+      data-title="01 · Sosialisasi Aplikasi SAKTI">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="hero-grid welcome-grid" data-depth="0.16"></div>
+        <div class="welcome-aurora welcome-aurora-1" data-depth="0.28"></div>
+        <div class="welcome-aurora welcome-aurora-2" data-depth="-0.22"></div>
+        <div class="welcome-aurora welcome-aurora-3" data-depth="0.18"></div>
+        <div class="welcome-beam"></div>
+        <div class="welcome-particles">
+          <span class="w-particle p1"></span>
+          <span class="w-particle p2"></span>
+          <span class="w-particle p3"></span>
+          <span class="w-particle p4"></span>
+          <span class="w-particle p5"></span>
+          <span class="w-particle p6"></span>
+          <span class="w-particle p7"></span>
+        </div>
+        <div class="watermark-num" data-depth="0.24">2026</div>
+      </div>
+
+      <div class="slide-container welcome-layout">
+        <div class="welcome-content" data-depth="-0.08">
+          <div class="welcome-org-row">
+            <div class="welcome-crest-img">
+              <img src="Logo_kabupaten_serang.png" alt="Logo Kabupaten Serang" />
+            </div>
+            <div class="welcome-org-text">
+              <strong>Pemerintah Kabupaten Serang</strong>
+              <small>Kegiatan Resmi Bimbingan &amp; Pengenalan Sistem ASN</small>
+            </div>
+          </div>
+
+          <div class="welcome-date-pill">
+            <span class="pulse-dot"></span>
+            <span class="material-symbols-outlined" aria-hidden="true">calendar_month</span>
+            <span>8 s.d 9 Desember 2026</span>
+          </div>
+
+          <h1 class="welcome-title">
+            Sosialisasi Penggunaan<br />
+            <span class="welcome-title-accent">Aplikasi SAKTI</span>
+          </h1>
+
+          <div class="welcome-acronym-card">
+            <div class="welcome-acronym-head">
+              <span class="welcome-acronym-tag">SAKTI</span>
+              <span class="welcome-acronym-full">Sistem Absensi, Kinerja dan Tunjangan Terintegrasi</span>
+            </div>
+            <p class="welcome-desc">
+              Platform digital terpadu Aparatur Sipil Negara untuk presensi biometrik wajah, pengelolaan dinas luar dan
+              cuti, pelaporan output kinerja harian, penilaian 360° BerAKHLAK, serta pemantauan capaian TPP.
+            </p>
+          </div>
+
+          <div class="welcome-event-strip">
+            <div class="welcome-meta-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">event</span>
+              <div>
+                <strong>8–9 Des 2026</strong>
+              </div>
+            </div>
+            <div class="welcome-meta-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">badge</span>
+              <div>
+                <strong>ASN Kab. Serang</strong>
+              </div>
+            </div>
+            <div class="welcome-meta-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">smartphone</span>
+              <div>
+                <strong>Android · Play Store</strong>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+
+        <div class="welcome-visual" data-depth="0.14">
+          <div class="welcome-halo" aria-hidden="true"></div>
+          <div class="welcome-orbit" aria-hidden="true"></div>
+          <div class="welcome-orbit-inner" aria-hidden="true"></div>
+
+          <div class="welcome-float-chip welcome-chip-top">
+            <span class="material-symbols-outlined icon-blue" aria-hidden="true">verified_user</span>
+            <div>
+              <small>Halaman Login Resmi</small>
+              <strong>Aplikasi SAKTI</strong>
+            </div>
+          </div>
+
+          <div class="welcome-phone-float">
+            <div class="welcome-phone-frame">
+              <div class="welcome-phone-notch" aria-hidden="true"></div>
+              <div class="welcome-phone-screen">
+                <iframe
+                  src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/login_sakti/code.html"
+                  style="width:100%; height:100%; border:none;" title="UI Login SAKTI"></iframe>
+                <div class="welcome-phone-sheen" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="welcome-float-chip welcome-chip-bottom">
+            <span class="material-symbols-outlined icon-green" aria-hidden="true">fingerprint</span>
+            <div>
+              <small>Terintegrasi</small>
+              <strong>Dengan SIMPEG</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: PENGENALAN SAKTI (INTERAKTIF) -->
+    <section class="slide slide-hero" id="slide-2" data-slide="1" data-title="02 · Pengenalan SAKTI">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="hero-grid" data-depth="0.18"></div>
+        <div class="orb orb-1" data-depth="0.32"></div>
+        <div class="orb orb-2" data-depth="-0.22"></div>
+        <div class="watermark-num" data-depth="0.26">SAKTI</div>
+      </div>
+
+      <div class="slide-container hero-layout">
+        <div class="hero-content" data-depth="-0.08">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot"></span>
+            Panduan Resmi Penggunaan Aplikasi ASN
+          </div>
+          <h1 class="hero-title">
+            Tutorial Aplikasi<br />
+            <span>Presensi SAKTI</span>
+          </h1>
+          <p class="hero-subtitle">
+            <strong>Sistem Absensi, Kinerja dan Tunjangan Terintegrasi</strong> — pelajari seluruh alur kerja harian ASN
+            mulai dari mengunduh aplikasi, masuk akun SIKKASEP, cek koordinat &amp; verifikasi wajah, dinas luar &amp;
+            cuti, input kinerja, hingga pantauan capaian TPP.
+          </p>
+
+          <div class="module-grid">
+            <a href="#slide-3" class="module-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">install_mobile</span>
+              <span>Play Store</span>
+            </a>
+            <a href="#slide-4" class="module-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">login</span>
+              <span>Login NIP</span>
+            </a>
+            <a href="#slide-5" class="module-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">face</span>
+              <span>Presensi Wajah</span>
+            </a>
+            <a href="#slide-6" class="module-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
+              <span>Alternatif Selfie</span>
+            </a>
+            <a href="#slide-7" class="module-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">flight_takeoff</span>
+              <span>Dinas Luar</span>
+            </a>
+            <a href="#slide-8" class="module-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">newspaper</span>
+              <span>Berita &amp; News</span>
+            </a>
+            <a href="#slide-9" class="module-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">event_busy</span>
+              <span>Cuti</span>
+            </a>
+            <a href="#slide-10" class="module-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">assignment</span>
+              <span>Kinerja Harian</span>
+            </a>
+            <a href="#slide-11" class="module-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">track_changes</span>
+              <span>Penilaian 360°</span>
+            </a>
+            <a href="#slide-12" class="module-chip">
+              <span class="material-symbols-outlined" aria-hidden="true">account_balance_wallet</span>
+              <span>Rekap &amp; TPP</span>
+            </a>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#slide-3" class="primary-cta">
+              <span>Mulai Tutorial</span>
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_downward</span>
+            </a>
+            <button type="button" class="secondary-cta" id="heroFullscreenBtn">
+              <span class="material-symbols-outlined" aria-hidden="true">fullscreen</span>
+              <span>Presentasi Layar Penuh (F)</span>
+            </button>
+          </div>
+          <div class="hero-meta">
+            <span class="material-symbols-outlined" aria-hidden="true">touch_app</span>
+            <span>Layar HP di sebelah kanan <strong>bisa digulir &amp; diklik langsung</strong></span>
+          </div>
+        </div>
+
+        <div class="visual-stage" data-depth="0.14">
+          <div class="phone-slot">
+            <div class="phone-device">
+              <div class="phone-bar">
+                <span class="phone-notch"></span>
+                <button type="button" class="expand-btn" data-expand-frame="frame-slide-2"
+                  data-expand-title="Login — SAKTI" title="Buka layar lebih besar">
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+                </button>
+              </div>
+              <div class="phone-screen">
+                <iframe id="frame-slide-2"
+                  src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/login_sakti/code.html?v=4"
+                  title="UI Login SAKTI"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: UNDUH APLIKASI DI PLAY STORE -->
+    <section class="slide slide-light" id="slide-3" data-slide="2" data-title="03 · Unduh di Play Store">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="bg-shape shape-circle" data-depth="0.24"></div>
+        <div class="bg-shape shape-dots" data-depth="-0.18"></div>
+        <div class="watermark-num" data-depth="0.30">03</div>
+      </div>
+
+      <div class="slide-container split-layout">
+        <div class="tutorial-col" data-depth="-0.08">
+          <div class="slide-kicker">
+            <span class="step-badge">LANGKAH 01</span>
+            <span class="kicker-tag">Persiapan Awal</span>
+          </div>
+          <h2 class="slide-title">Unduh &amp; Pasang Aplikasi SAKTI di Play Store</h2>
+          <p class="slide-lead">
+            Sebelum masuk ke akun kepegawaian, pastikan aplikasi resmi <strong>SAKTI</strong> sudah terpasang di ponsel
+            Android Anda melalui Google Play Store.
+          </p>
+
+          <ol class="step-list">
+            <li class="step-card is-active">
+              <span class="step-num">1</span>
+              <div>
+                <h3>Buka Play Store &amp; Cari "SAKTI"</h3>
+                <p>Ketuk bilah pencarian di bagian atas Google Play Store, ketik kata kunci <strong>SAKTI</strong>, lalu
+                  tekan tombol cari.</p>
+              </div>
+            </li>
+            <li class="step-card">
+              <span class="step-num">2</span>
+              <div>
+                <h3>Pastikan Logo &amp; Pengembang Resmi</h3>
+                <p>Pilih aplikasi <strong>SAKTI</strong> berlogo Kabupaten Serang dengan pengembang <strong>PT. Easystem
+                    Smart Tech</strong> (kategori <em>Produktivitas • Layanan Publik</em>).</p>
+              </div>
+            </li>
+            <li class="step-card">
+              <span class="step-num">3</span>
+              <div>
+                <h3>Tekan Tombol Instal &amp; Buka</h3>
+                <p>Ketuk tombol biru <strong>Instal</strong> (ukuran ±<code class="mono-inline">18 MB</code>), tunggu
+                  proses unduh selesai, lalu buka aplikasi untuk mulai login.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="callout-box callout-info">
+            <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+            <p><strong>Persiapan Foto (Di Luar Aplikasi) &amp; Izin Perangkat:</strong> Sebelum menggunakan SAKTI,
+              perbarui foto profil terkini beresolusi tinggi (ganti mandiri dengan verifikasi <strong>Admin Perangkat
+                Daerah</strong>, atau lewat <strong>Admin Perangkat Daerah / Kecamatan</strong>) agar pengenalan wajah
+              berjalan lancar, serta izinkan akses <strong>Kamera</strong> dan <strong>Lokasi (GPS)</strong>.</p>
+          </div>
+        </div>
+
+        <div class="visual-stage" data-depth="0.12">
+          <div class="screen-toolbar">
+            <span class="screen-label">
+              <span class="material-symbols-outlined" aria-hidden="true">shop</span>
+              Layar: Google Play Store · Pencarian <code class="mono-inline">SAKTI</code>
+            </span>
+            <button type="button" class="expand-pill" data-expand-frame="frame-slide-3"
+              data-expand-title="Play Store — SAKTI">
+              <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+              Perbesar
+            </button>
+          </div>
+
+          <div class="phone-slot">
+            <div class="phone-device">
+              <div class="phone-bar"><span class="phone-notch"></span></div>
+              <div class="phone-screen">
+                <iframe id="frame-slide-3"
+                  src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/play_store/code.html?v=3"
+                  title="UI Play Store SAKTI"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: LOGIN AKUN ASN -->
+    <section class="slide slide-tinted" id="slide-4" data-slide="3" data-title="04 · Login Akun ASN">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="bg-shape shape-ring" data-depth="0.24"></div>
+        <div class="bg-shape shape-grid" data-depth="-0.18"></div>
+        <div class="watermark-num" data-depth="0.30">04</div>
+      </div>
+
+      <div class="slide-container split-layout split-reverse">
+        <div class="visual-stage" data-depth="0.12">
+          <div class="screen-toolbar">
+            <span class="screen-label">
+              <span class="material-symbols-outlined" aria-hidden="true">smartphone</span>
+              Layar: Login SAKTI · Akun <code class="mono-inline">SIKKASEP</code>
+            </span>
+            <button type="button" class="expand-pill" data-expand-frame="frame-slide-4"
+              data-expand-title="Login — SAKTI">
+              <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+              Perbesar
+            </button>
+          </div>
+
+          <div class="phone-slot">
+            <div class="phone-device">
+              <div class="phone-bar"><span class="phone-notch"></span></div>
+              <div class="phone-screen">
+                <iframe id="frame-slide-4"
+                  src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/login_sakti/code.html?v=4"
+                  title="UI Login SAKTI"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tutorial-col" data-depth="-0.08">
+          <div class="slide-kicker">
+            <span class="step-badge">LANGKAH 02</span>
+            <span class="kicker-tag">Autentikasi Akun SIKKASEP</span>
+          </div>
+          <h2 class="slide-title">Masuk ke Aplikasi Menggunakan Akun SIKKASEP</h2>
+          <p class="slide-lead">
+            Setiap ASN login ke aplikasi SAKTI menggunakan <strong>akun SIKKASEP</strong> resmi yang sudah terintegrasi
+            dengan data kepegawaian.
+          </p>
+
+          <ol class="step-list">
+            <li class="step-card is-active">
+              <span class="step-num">1</span>
+              <div>
+                <h3>Masukkan 18 Digit NIP Akun SIKKASEP</h3>
+                <p>Ketuk kolom <strong>NIP</strong> berikon kartu identitas dan pastikan seluruh 18 digit nomor induk
+                  pegawai akun SIKKASEP terisi tanpa spasi.</p>
+              </div>
+            </li>
+            <li class="step-card">
+              <span class="step-num">2</span>
+              <div>
+                <h3>Isi Kata Sandi Akun SIKKASEP</h3>
+                <p>Ketik kata sandi akun <strong>SIKKASEP</strong> pada kolom berikon gembok. Gunakan ikon mata
+                  (<em>visibility</em>) di sebelah kanan untuk mengecek ejaan huruf besar/kecil.</p>
+              </div>
+            </li>
+            <li class="step-card">
+              <span class="step-num">3</span>
+              <div>
+                <h3>Tekan Tombol Masuk</h3>
+                <p>Ketuk tombol biru <strong>Masuk</strong> untuk membuka halaman Beranda, lalu periksa titik koordinat
+                  lokasi kerja dan jadwal Anda.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="callout-box callout-info">
+            <span class="material-symbols-outlined" aria-hidden="true">info</span>
+            <p><strong>Lupa Kata Sandi?</strong> Apabila lupa kata sandi akun SIKKASEP, silakan hubungi <strong>Admin
+                Perangkat Daerah</strong> atau <strong>Admin Kecamatan</strong> masing-masing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide-light" id="slide-5" data-slide="4"
+      data-title="05 · Presensi Masuk dan Verifikasi Wajah">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="bg-shape shape-circle" data-depth="0.26"></div>
+        <div class="bg-shape shape-dots" data-depth="-0.16"></div>
+        <div class="watermark-num" data-depth="0.28">05</div>
+      </div>
+
+      <div class="slide-container split-layout">
+        <div class="tutorial-col" data-depth="-0.08">
+          <div class="slide-kicker">
+            <span class="step-badge">LANGKAH 03</span>
+            <span class="kicker-tag">Presensi Harian</span>
+          </div>
+          <h2 class="slide-title">Presensi Masuk dan Verifikasi Wajah</h2>
+          <p class="slide-lead">
+            Klik setiap langkah di bawah atau gunakan tombol panah untuk melihat transisi layar secara langsung.
+          </p>
+
+          <ol class="step-list interactive-steps" data-step-group="slide5">
+            <li class="step-card is-active" data-switch-frame="frame-slide-5"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/beranda/code.html"
+              data-step-index="0">
+              <span class="step-num">1</span>
+              <div>
+                <h3>Cek Titik Koordinat Peta &amp; Ketuk Masuk</h3>
+                <p>Setelah berhasil login, periksa 3 pin koordinat pada peta sebelum mengetuk tombol
+                  <strong>Masuk</strong>. Bila titik merah tempat kerja tidak sesuai, hubungi <strong>BKPSDM Kabupaten
+                    Serang</strong>.
+                </p>
+                <div class="coord-legend">
+                  <span class="coord-pill"><span class="coord-dot is-red"></span>Merah: Tempat Kerja</span>
+                  <span class="coord-pill"><span class="coord-dot is-blue"></span>Biru: Posisi Device</span>
+                  <span class="coord-pill"><span class="coord-dot is-yellow"></span>Kuning: Apel / Upacara</span>
+                </div>
+              </div>
+            </li>
+            <li class="step-card" data-switch-frame="frame-slide-5"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/verifikasi_wajah/code.html?v=2"
+              data-step-index="1">
+              <span class="step-num">2</span>
+              <div>
+                <h3>Arahkan Kamera untuk Face Recognition</h3>
+                <p>Sistem akan meminta Anda <strong>mengarahkan kamera ke wajah</strong> guna proses <em>face
+                    recognition</em>. Ikuti deteksi wajah dan instruksi berkedip.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="callout-box callout-tip">
+            <span class="material-symbols-outlined" aria-hidden="true">lightbulb</span>
+            <p><strong>Tips Presensi:</strong> Lakukan <em>face recognition</em> di tempat terang tanpa masker atau kacamata gelap agar pengenalan wajah instan berhasil.</p>
+          </div>
+        </div>
+
+        <div class="visual-stage" data-depth="0.12">
+          <div class="screen-switcher" role="tablist" aria-label="Tahapan Presensi Harian">
+            <button type="button" class="switch-tab is-active" data-target-frame="frame-slide-5"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/beranda/code.html"
+              data-step-group="slide5" data-step-index="0">
+              1. Beranda Awal
+            </button>
+            <button type="button" class="switch-tab" data-target-frame="frame-slide-5"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/verifikasi_wajah/code.html?v=2"
+              data-step-group="slide5" data-step-index="1">
+              2. Verifikasi Wajah
+            </button>
+          </div>
+
+          <div class="phone-slot">
+            <div class="phone-device">
+              <div class="phone-bar">
+                <span class="phone-notch"></span>
+                <button type="button" class="expand-btn" data-expand-frame="frame-slide-5"
+                  data-expand-title="Alur Presensi &amp; Verifikasi Wajah" title="Perbesar layar">
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+                </button>
+              </div>
+              <div class="phone-screen">
+                <iframe id="frame-slide-5"
+                  src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/beranda/code.html"
+                  title="UI Presensi SAKTI"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide-light" id="slide-6" data-slide="5" data-title="06 · Metode Alternatif Presensi">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="bg-shape shape-circle" data-depth="0.26"></div>
+        <div class="bg-shape shape-dots" data-depth="-0.16"></div>
+        <div class="watermark-num" data-depth="0.28">06</div>
+      </div>
+
+      <div class="slide-container split-layout">
+        <div class="tutorial-col" data-depth="-0.08">
+          <div class="slide-kicker"><span class="step-badge">LANGKAH 03</span><span class="kicker-tag">Alternatif Presensi</span></div>
+          <h2 class="slide-title">Metode Alternatif Jika Gagal</h2>
+          <p class="slide-lead">
+            Gunakan opsi metode alternatif apabila verifikasi wajah mengalami kendala.
+          </p>
+
+          <ol class="step-list interactive-steps" data-step-group="slide6-tabs">
+            <li class="step-card is-active" data-switch-frame="frame-slide-6"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/pilih_metode_absen/code.html" data-step-index="0" data-step-group="slide6-tabs">
+              <span class="step-num">1</span>
+              <div>
+                <h3>Opsi Pilih Metode Absen</h3>
+                <p>Jika verifikasi wajah terkendala, pilih opsi alternatif seperti <strong>Kamera Selfie</strong>.</p>
+              </div>
+            </li>
+            <li class="step-card" data-switch-frame="frame-slide-6"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/kamera_selfie/code.html" data-step-index="1" data-step-group="slide6-tabs">
+              <span class="step-num">2</span>
+              <div>
+                <h3>Ambil Foto Selfie</h3>
+                <p>Lakukan pengambilan foto selfie. Setelah berhasil, presensi masuk sah terekam.</p>
+              </div>
+            </li>
+            <li class="step-card" data-switch-frame="frame-slide-6"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/beranda_sudah_masuk/code.html" data-step-index="2" data-step-group="slide6-tabs">
+              <span class="step-num">3</span>
+              <div>
+                <h3>Berhasil Absen & Progres (20%)</h3>
+                <p>Tombol berubah jadi <strong>Pulang</strong> dan indikator progres capaian harian berada pada posisi 20%.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="visual-stage" data-depth="0.12">
+          <div class="screen-switcher" role="tablist" aria-label="Tahapan Metode Alternatif">
+            <button type="button" class="switch-tab is-active" data-target-frame="frame-slide-6"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/pilih_metode_absen/code.html"
+              data-step-group="slide6-tabs" data-step-index="0">
+              1. Pilih Metode
+            </button>
+            <button type="button" class="switch-tab" data-target-frame="frame-slide-6"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/kamera_selfie/code.html"
+              data-step-group="slide6-tabs" data-step-index="1">
+              2. Kamera Selfie
+            </button>
+            <button type="button" class="switch-tab" data-target-frame="frame-slide-6"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/beranda_sudah_masuk/code.html"
+              data-step-group="slide6-tabs" data-step-index="2">
+              3. Beranda (20%)
+            </button>
+          </div>
+
+          <div class="phone-slot">
+            <div class="phone-device">
+              <div class="phone-bar">
+                <span class="phone-notch"></span>
+                <button type="button" class="expand-btn" data-expand-frame="frame-slide-6"
+                  data-expand-title="Metode Alternatif Presensi" title="Perbesar layar">
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+                </button>
+              </div>
+              <div class="phone-screen">
+                <iframe id="frame-slide-6"
+                  src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/pilih_metode_absen/code.html"
+                  title="UI Alternatif SAKTI"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: DINAS LUAR (3 LAYAR INTERAKTIF) -->
+    <section class="slide slide-tinted" id="slide-7" data-slide="6" data-title="07 · Pengajuan Dinas Luar">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="bg-shape shape-ring" data-depth="0.22"></div>
+        <div class="bg-shape shape-grid" data-depth="-0.15"></div>
+        <div class="watermark-num" data-depth="0.28">07</div>
+      </div>
+
+      <div class="slide-container split-layout split-reverse">
+        <div class="visual-stage" data-depth="0.12">
+          <div class="screen-switcher" role="tablist" aria-label="Layar Dinas Luar">
+            <button type="button" class="switch-tab is-active" data-target-frame="frame-slide-7"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/dinas_luar/code.html"
+              data-step-group="slide7" data-step-index="0">
+              1. Daftar Dinas Luar
+            </button>
+            <button type="button" class="switch-tab" data-target-frame="frame-slide-7"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/tambah_dinas_luar/code.html"
+              data-step-group="slide7" data-step-index="1">
+              2. Form Dinas Luar (SP)
+            </button>
+            <button type="button" class="switch-tab" data-target-frame="frame-slide-7"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/tambah_dinas_luar_pagi/code.html"
+              data-step-group="slide7" data-step-index="2">
+              3. DL Pagi / Sore (Selfie)
+            </button>
+          </div>
+
+          <div class="phone-slot">
+            <div class="phone-device">
+              <div class="phone-bar">
+                <span class="phone-notch"></span>
+                <button type="button" class="expand-btn" data-expand-frame="frame-slide-7"
+                  data-expand-title="Modul Dinas Luar" title="Perbesar layar">
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+                </button>
+              </div>
+              <div class="phone-screen">
+                <iframe id="frame-slide-7"
+                  src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/dinas_luar/code.html"
+                  title="UI Dinas Luar SAKTI"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tutorial-col" data-depth="-0.08">
+          <div class="slide-kicker">
+            <span class="step-badge">LANGKAH 04</span>
+            <span class="kicker-tag">Penugasan Resmi</span>
+          </div>
+          <h2 class="slide-title">Mengajukan &amp; Memantau Dinas Luar</h2>
+          <p class="slide-lead">
+            Tekan tombol <strong>Dinas Luar</strong> pada halaman Beranda untuk melihat riwayat pengajuan serta
+            menambahkan penugasan luar kantor.
+          </p>
+
+          <ol class="step-list interactive-steps" data-step-group="slide7">
+            <li class="step-card is-active" data-switch-frame="frame-slide-7"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/dinas_luar/code.html"
+              data-step-index="0">
+              <span class="step-num">1</span>
+              <div>
+                <h3>Lihat Daftar Dinas Luar Terverifikasi</h3>
+                <p>Setelah menekan menu <strong>Dinas Luar</strong> di Beranda, akan tampil daftar dinas luar yang sudah
+                  diinput dan diverifikasi oleh <strong>Admin Perangkat Daerah / Kecamatan</strong>.</p>
+              </div>
+            </li>
+            <li class="step-card" data-switch-frame="frame-slide-7"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/tambah_dinas_luar/code.html"
+              data-step-index="1">
+              <span class="step-num">2</span>
+              <div>
+                <h3>Klik Tambah & Pilih Dinas Luar</h3>
+                <p>Klik <strong>Tambah +</strong> untuk melihat form pengajuan. Anda dapat memilih jenis <strong>Dinas
+                    Luar</strong> (wajib lampirkan SP PDF), <strong>Dinas Luar Pagi</strong>, atau <strong>Dinas Luar
+                    Sore</strong>.</p>
+              </div>
+            </li>
+            <li class="step-card" data-switch-frame="frame-slide-7"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/tambah_dinas_luar_pagi/code.html"
+              data-step-index="2">
+              <span class="step-num">3</span>
+              <div>
+                <h3>Lampirkan Berkas atau Foto</h3>
+                <p>Untuk <strong>Dinas Luar</strong>, unggah <strong>SP (PDF)</strong>. Untuk <strong>Dinas Luar Pagi /
+                    Sore</strong>, wajib <strong>foto selfie</strong> menggunakan aplikasi SAKTI sebelum klik
+                  <strong>Simpan</strong>.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="callout-box callout-amber">
+            <span class="material-symbols-outlined" aria-hidden="true">picture_as_pdf</span>
+            <p><strong>Syarat Pengajuan:</strong> Kategori <strong>Dinas Luar</strong> wajib mengunggah <strong>SP
+                (PDF)</strong>, sedangkan <strong>Dinas Luar Pagi / Sore</strong> wajib foto <strong>selfie</strong>
+              langsung dari aplikasi SAKTI.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 8: BERITA & INFORMASI (NEWS) -->
+    <section class="slide slide-light" id="slide-8" data-slide="7" data-title="08 · Berita &amp; Informasi (News)">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="bg-shape shape-circle" data-depth="0.22"></div>
+        <div class="bg-shape shape-dots" data-depth="-0.16"></div>
+        <div class="watermark-num" data-depth="0.28">08</div>
+      </div>
+
+      <div class="slide-container split-layout">
+        <div class="tutorial-col" data-depth="-0.08">
+          <div class="slide-kicker">
+            <span class="step-badge">LANGKAH 05</span>
+            <span class="kicker-tag">Kanal Informasi Resmi</span>
+          </div>
+          <h2 class="slide-title">Berita &amp; Informasi Kepegawaian (News)</h2>
+          <p class="slide-lead">
+            Akses tab <strong>News</strong> pada bilah navigasi bawah aplikasi SAKTI untuk memantau pengumuman resmi,
+            artikel kegiatan ASN, dan siaran informasi BKPSDM Kabupaten Serang.
+          </p>
+
+          <ol class="step-list">
+            <li class="step-card is-active">
+              <span class="step-num">1</span>
+              <div>
+                <h3>Buka Tab News di Navigasi Bawah</h3>
+                <p>Ketuk ikon <strong>News</strong> di tengah bilah menu bawah (antara <em>Kinerja</em> dan
+                  <em>Penilaian</em>) untuk membuka daftar Berita &amp; Informasi terbaru.
+                </p>
+              </div>
+            </li>
+            <li class="step-card">
+              <span class="step-num">2</span>
+              <div>
+                <h3>Pilih Artikel Berita atau Video Informasi</h3>
+                <p>Ketuk kartu berita dari portal resmi <strong>bkpsdm.serangkab.go.id</strong> maupun tayangan
+                  informasi seperti <strong>BKPSDM Menyapa Pegawai</strong> untuk membaca atau menontonnya.</p>
+              </div>
+            </li>
+            <li class="step-card">
+              <span class="step-num">3</span>
+              <div>
+                <h3>Pantau Pengumuman &amp; INFO Kebijakan</h3>
+                <p>Periksa kartu berlabel <strong>INFO</strong> agar Anda selalu memperoleh informasi kepegawaian,
+                  edaran presensi, serta jadwal kegiatan terbaru di lingkungan Pemkab Serang.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="callout-box callout-info">
+            <span class="material-symbols-outlined" aria-hidden="true">newspaper</span>
+            <p><strong>Sumber Resmi:</strong> Seluruh informasi di menu News terhubung langsung dengan kanal resmi
+              <strong>BKPSDM Kabupaten Serang</strong> sehingga keakuratannya terjamin.
+            </p>
+          </div>
+        </div>
+
+        <div class="visual-stage" data-depth="0.12">
+          <div class="screen-toolbar">
+            <span class="screen-label">
+              <span class="material-symbols-outlined" aria-hidden="true">newspaper</span>
+              Layar: News · Berita &amp; Informasi BKPSDM
+            </span>
+            <button type="button" class="expand-pill" data-expand-frame="frame-slide-8"
+              data-expand-title="Berita &amp; Informasi — SAKTI">
+              <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+              Perbesar
+            </button>
+          </div>
+
+          <div class="phone-slot">
+            <div class="phone-device">
+              <div class="phone-bar"><span class="phone-notch"></span></div>
+              <div class="phone-screen">
+                <iframe id="frame-slide-8"
+                  src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/news/code.html"
+                  title="UI Berita &amp; Informasi SAKTI"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 9: PENGAJUAN CUTI -->
+    <section class="slide slide-tinted" id="slide-9" data-slide="8" data-title="09 · Pengajuan Cuti">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="bg-shape shape-ring" data-depth="0.22"></div>
+        <div class="bg-shape shape-grid" data-depth="-0.16"></div>
+        <div class="watermark-num" data-depth="0.28">09</div>
+      </div>
+
+      <div class="slide-container split-layout split-reverse">
+        <div class="visual-stage" data-depth="0.12">
+          <div class="screen-switcher" role="tablist" aria-label="Layar Pengajuan Cuti">
+            <button type="button" class="switch-tab is-active" data-target-frame="frame-slide-9"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/pengajuan_cuti/code.html"
+              data-step-group="slide9" data-step-index="0">
+              Daftar Cuti
+            </button>
+            <button type="button" class="switch-tab" data-target-frame="frame-slide-9"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/tambah_cuti/code.html"
+              data-step-group="slide9" data-step-index="1">
+              Form Tambah Cuti
+            </button>
+          </div>
+
+          <div class="phone-slot">
+            <div class="phone-device">
+              <div class="phone-bar">
+                <span class="phone-notch"></span>
+                <button type="button" class="expand-btn" data-expand-frame="frame-slide-9"
+                  data-expand-title="Modul Pengajuan Cuti" title="Perbesar layar">
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+                </button>
+              </div>
+              <div class="phone-screen">
+                <iframe id="frame-slide-9"
+                  src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/pengajuan_cuti/code.html"
+                  title="UI Pengajuan Cuti SAKTI"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tutorial-col" data-depth="-0.08">
+          <div class="slide-kicker">
+            <span class="step-badge">LANGKAH 06</span>
+            <span class="kicker-tag">Perizinan &amp; Cuti</span>
+          </div>
+          <h2 class="slide-title">Pengajuan Cuti &amp; Kelengkapan Berkas</h2>
+          <p class="slide-lead">
+            Akses menu <strong>Cuti</strong> dari Beranda untuk mengajukan Cuti Tahunan, Cuti Sakit, Cuti Alasan
+            Penting, hingga Cuti Melahirkan tanpa berkas fisik berulang.
+          </p>
+
+          <ol class="step-list interactive-steps" data-step-group="slide9">
+            <li class="step-card is-active" data-switch-frame="frame-slide-9"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/pengajuan_cuti/code.html"
+              data-step-index="0">
+              <span class="step-num">1</span>
+              <div>
+                <h3>Lihat Daftar &amp; Unggah Ulang Dokumen</h3>
+                <p>Filter riwayat cuti per bulan. Bila suatu pengajuan memerlukan berkas susulan, gunakan ikon
+                  <strong>Unggah PDF</strong> langsung pada kartu cuti terkait.
+                </p>
+              </div>
+            </li>
+            <li class="step-card" data-switch-frame="frame-slide-9"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/tambah_cuti/code.html"
+              data-step-index="1">
+              <span class="step-num">2</span>
+              <div>
+                <h3>Cek Sisa Cuti &amp; Pilih Pejabat Penyetuju</h3>
+                <p>Tekan <strong>Tambah +</strong>, pilih jenis cuti, periksa kartu <strong>Sisa Cuti Tahun Lalu &amp;
+                    Tahun Berjalan</strong>, tentukan <strong>Atasan Langsung</strong> dan <strong>Pejabat Pemberi
+                    Cuti</strong>, unggah file (<code class="mono-inline">pdf / jpg / png</code>), lalu klik
+                  <strong>Simpan</strong>.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="callout-box callout-info">
+            <span class="material-symbols-outlined" aria-hidden="true">upload_file</span>
+            <p><strong>Fleksibilitas Lampiran:</strong> Formulir cuti mendukung unggahan surat dokter atau berkas
+              pendukung dalam format <strong>PDF, JPG, maupun PNG</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 10: KINERJA & OUTPUT HARIAN -->
+    <section class="slide slide-light" id="slide-10" data-slide="9" data-title="10 · Kinerja &amp; Output Harian">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="bg-shape shape-circle" data-depth="0.22"></div>
+        <div class="bg-shape shape-dots" data-depth="-0.18"></div>
+        <div class="watermark-num" data-depth="0.28">10</div>
+      </div>
+
+      <div class="slide-container split-layout">
+        <div class="tutorial-col" data-depth="-0.08">
+          <div class="slide-kicker">
+            <span class="step-badge">LANGKAH 07</span>
+            <span class="kicker-tag">Produktivitas ASN</span>
+          </div>
+          <h2 class="slide-title">Mencatat Output Kerja &amp; Validasi Atasan</h2>
+          <p class="slide-lead">
+            Setelah presensi masuk, lengkapi capaian harian melalui tab <strong>Kinerja</strong> di bilah navigasi bawah
+            agar perhitungan poin kinerja dan TPP berjalan optimal.
+          </p>
+
+          <ol class="step-list interactive-steps" data-step-group="slide10">
+            <li class="step-card is-active" data-switch-frame="frame-slide-10"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/kinerja/code.html"
+              data-step-index="0">
+              <span class="step-num">1</span>
+              <div>
+                <h3>Pantau Output Kerja &amp; Validasi Kerja</h3>
+                <p>Filter periode <strong>Tahun</strong> dan <strong>Bulan</strong> untuk memastikan seluruh laporan
+                  berstatus hijau <strong>Diverifikasi</strong>. Pejabat penilai dapat berpindah ke tab <strong>Validasi
+                    Kerja</strong> untuk memvalidasi bawahan.</p>
+              </div>
+            </li>
+            <li class="step-card" data-switch-frame="frame-slide-10"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/tambah_output_kerja/code.html"
+              data-step-index="1">
+              <span class="step-num">2</span>
+              <div>
+                <h3>Tambah Output Kerja Harian</h3>
+                <p>Klik <strong>Tambah Output Kerja +</strong>, pilih tanggal, tentukan <strong>Aktivitas
+                    Harian</strong> dari daftar (atau aktifkan opsi <em>Isi Manual</em>), masukkan
+                  <strong>Kuantitas</strong> dan <strong>Satuan</strong> (Dokumen/Laporan/Kegiatan), lalu tekan
+                  <strong>Simpan</strong>.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="callout-box callout-tip">
+            <span class="material-symbols-outlined" aria-hidden="true">task_alt</span>
+            <p><strong>Kebiasaan Baik:</strong> Biasakan menginput output kerja sebelum jam pulang agar tidak menumpuk
+              di akhir bulan saat tutup buku verifikasi kinerja.</p>
+          </div>
+        </div>
+
+        <div class="visual-stage" data-depth="0.12">
+          <div class="screen-switcher" role="tablist" aria-label="Layar Kinerja">
+            <button type="button" class="switch-tab is-active" data-target-frame="frame-slide-10"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/kinerja/code.html"
+              data-step-group="slide10" data-step-index="0">
+              Daftar Kinerja
+            </button>
+            <button type="button" class="switch-tab" data-target-frame="frame-slide-10"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/tambah_output_kerja/code.html"
+              data-step-group="slide10" data-step-index="1">
+              Input Output Kerja
+            </button>
+          </div>
+
+          <div class="phone-slot">
+            <div class="phone-device">
+              <div class="phone-bar">
+                <span class="phone-notch"></span>
+                <button type="button" class="expand-btn" data-expand-frame="frame-slide-10"
+                  data-expand-title="Modul Kinerja Harian" title="Perbesar layar">
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+                </button>
+              </div>
+              <div class="phone-screen">
+                <iframe id="frame-slide-10"
+                  src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/kinerja/code.html"
+                  title="UI Kinerja SAKTI"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 11: PENILAIAN 360 BERAKHLAK -->
+    <section class="slide slide-tinted" id="slide-11" data-slide="10" data-title="11 · Penilaian 360° BerAKHLAK">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="bg-shape shape-ring" data-depth="0.24"></div>
+        <div class="bg-shape shape-grid" data-depth="-0.15"></div>
+        <div class="watermark-num" data-depth="0.28">11</div>
+      </div>
+
+      <div class="slide-container split-layout split-reverse">
+        <div class="visual-stage" data-depth="0.12">
+          <div class="screen-switcher" role="tablist" aria-label="Layar Penilaian 360">
+            <button type="button" class="switch-tab is-active" data-target-frame="frame-slide-11"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/penilaian_360/code.html?v=2"
+              data-step-group="slide11" data-step-index="0">
+              Daftar Rekan
+            </button>
+            <button type="button" class="switch-tab" data-target-frame="frame-slide-11"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/penilaian_berakhlak/code.html"
+              data-step-group="slide11" data-step-index="1">
+              Kuesioner BerAKHLAK
+            </button>
+          </div>
+
+          <div class="phone-slot">
+            <div class="phone-device">
+              <div class="phone-bar">
+                <span class="phone-notch"></span>
+                <button type="button" class="expand-btn" data-expand-frame="frame-slide-11"
+                  data-expand-title="Penilaian 360° BerAKHLAK" title="Perbesar layar">
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+                </button>
+              </div>
+              <div class="phone-screen">
+                <iframe id="frame-slide-11"
+                  src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/penilaian_360/code.html?v=2"
+                  title="UI Penilaian 360 SAKTI"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tutorial-col" data-depth="-0.08">
+          <div class="slide-kicker">
+            <span class="step-badge">LANGKAH 08</span>
+            <span class="kicker-tag">Perilaku Kerja</span>
+          </div>
+          <h2 class="slide-title">Penilaian Perilaku 360° BerAKHLAK</h2>
+          <p class="slide-lead">
+            Setiap bulan, ASN memberikan penilaian perilaku kerja terhadap atasan, rekan sejawat, atau bawahan melalui
+            tab <strong>Penilaian</strong>.
+          </p>
+
+          <ol class="step-list interactive-steps" data-step-group="slide11">
+            <li class="step-card is-active" data-switch-frame="frame-slide-11"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/penilaian_360/code.html?v=2"
+              data-step-index="0">
+              <span class="step-num">1</span>
+              <div>
+                <h3>Pilih Rekan Berstatus Belum Dinilai</h3>
+                <p>Tentukan filter bulan &amp; tahun aktif, lalu ketuk kartu rekan kerja yang masih berlabel kuning
+                  <strong>Belum Dinilai</strong> (lengkap dengan nama dan NIP).
+                </p>
+              </div>
+            </li>
+            <li class="step-card" data-switch-frame="frame-slide-11"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/penilaian_berakhlak/code.html"
+              data-step-index="1">
+              <span class="step-num">2</span>
+              <div>
+                <h3>Beri Skor 1–5 pada Aspek BerAKHLAK</h3>
+                <p>Baca setiap indikator perilaku (dimulai dari aspek <em>Berorientasi Pelayanan</em> dan nilai
+                  BerAKHLAK lainnya), pilih skor <strong>1 hingga 5</strong> secara objektif, lalu kirim penilaian.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="callout-box callout-amber">
+            <span class="material-symbols-outlined" aria-hidden="true">warning</span>
+            <p><strong>Jangan Terlewat:</strong> Pastikan seluruh daftar rekan berstatus selesai dinilai sebelum batas
+              akhir periode bulanan agar rekap perilaku kerja tuntas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 12: PROFIL, TPP & REKAP PRESENSI -->
+    <section class="slide slide-light" id="slide-12" data-slide="11" data-title="12 · Profil, TPP &amp; Rekap Presensi">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="bg-shape shape-circle" data-depth="0.22"></div>
+        <div class="bg-shape shape-dots" data-depth="-0.16"></div>
+        <div class="watermark-num" data-depth="0.28">12</div>
+      </div>
+
+      <div class="slide-container split-layout">
+        <div class="tutorial-col" data-depth="-0.08">
+          <div class="slide-kicker">
+            <span class="step-badge">LANGKAH 09</span>
+            <span class="kicker-tag">Transparansi &amp; Rekap</span>
+          </div>
+          <h2 class="slide-title">Pantau Capaian TPP &amp; Kalender Presensi</h2>
+          <p class="slide-lead">
+            Buka tab <strong>Profil</strong> untuk melihat statistik kehadiran, simulasi besaran TPP berjalan, hingga
+            rincian jam masuk-pulang setiap hari.
+          </p>
+
+          <ol class="step-list interactive-steps" data-step-group="slide12">
+            <li class="step-card is-active" data-switch-frame="frame-slide-12"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/profil/code.html?v=2"
+              data-step-index="0">
+              <span class="step-num">1</span>
+              <div>
+                <h3>Cek Ringkasan Kehadiran &amp; Detail TPP</h3>
+                <p>Lihat jumlah <em>Hadir, Absen, Terlambat, Kinerja</em>, bandingkan <strong>Capaian TPP Saat
+                    Ini</strong> terhadap <strong>Target TPP</strong>, lalu gunakan tombol <strong>Pratinjau</strong>
+                  atau <strong>Unduh</strong> dokumen TPP.</p>
+              </div>
+            </li>
+            <li class="step-card" data-switch-frame="frame-slide-12"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/rekap_presensi/code.html?v=2"
+              data-step-index="1">
+              <span class="step-num">2</span>
+              <div>
+                <h3>Telusuri Kalender Rekap Presensi</h3>
+                <p>Dari menu <strong>Data Presensi</strong> di Profil, cek tab <em>Kehadiran / Cuti / Dinas Luar</em>.
+                  Kalender warna membedakan status <strong>Hadir, Cuti, Dinas Luar, Libur, Absen,</strong> dan
+                  <strong>WFH/WFA</strong> beserta jam masuk-pulang.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="callout-box callout-info">
+            <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+            <p><strong>Menu Layanan Lainnya:</strong> Di halaman Profil tersedia juga akses cepat ke <em>Informasi
+                Pegawai, Presensi Apel, Peraturan, Helpdesk,</em> dan <em>Logout</em>.</p>
+          </div>
+        </div>
+
+        <div class="visual-stage" data-depth="0.12">
+          <div class="screen-switcher" role="tablist" aria-label="Layar Profil dan Rekap">
+            <button type="button" class="switch-tab is-active" data-target-frame="frame-slide-12"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/profil/code.html?v=2"
+              data-step-group="slide12" data-step-index="0">
+              Profil &amp; Capaian TPP
+            </button>
+            <button type="button" class="switch-tab" data-target-frame="frame-slide-12"
+              data-src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/rekap_presensi/code.html?v=2"
+              data-step-group="slide12" data-step-index="1">
+              Kalender Rekap Presensi
+            </button>
+          </div>
+
+          <div class="phone-slot">
+            <div class="phone-device">
+              <div class="phone-bar">
+                <span class="phone-notch"></span>
+                <button type="button" class="expand-btn" data-expand-frame="frame-slide-12"
+                  data-expand-title="Profil &amp; Rekap Presensi" title="Perbesar layar">
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+                </button>
+              </div>
+              <div class="phone-screen">
+                <iframe id="frame-slide-12"
+                  src="stitch_aplikasi_presensi_asn_mobile/stitch_aplikasi_presensi_asn_mobile/profil/code.html?v=2"
+                  title="UI Profil SAKTI"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 13: TERIMA KASIH -->
+    <section class="slide slide-closing" id="slide-13" data-slide="12" data-title="13 · Terima Kasih">
+      <div class="parallax-bg" aria-hidden="true">
+        <div class="hero-grid" data-depth="0.16"></div>
+        <div class="orb orb-1" data-depth="0.28"></div>
+        <div class="orb orb-2" data-depth="-0.22"></div>
+        <div class="thankyou-glow" data-depth="0.12"></div>
+        <div class="watermark-num" data-depth="0.24">TERIMA KASIH</div>
+      </div>
+
+      <div class="slide-container thankyou-layout" data-depth="-0.06">
+        <div class="thankyou-crest-row">
+          <div class="crest-logo-box">
+            <img src="Logo_kabupaten_serang.png" alt="Logo Pemerintah Kabupaten Serang" />
+          </div>
+          <div class="crest-sakti-box">
+            <span class="material-symbols-outlined" aria-hidden="true">fingerprint</span>
+          </div>
+          <span class="crest-divider" aria-hidden="true"></span>
+          <div class="crest-label">
+            <strong>SAKTI · Pemerintah Kabupaten Serang</strong>
+            <small>Sistem Absensi, Kinerja dan Tunjangan Terintegrasi</small>
+          </div>
+        </div>
+
+        <div class="thankyou-hero">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot"></span>
+            Panduan Penggunaan Aplikasi ASN Selesai
+          </div>
+          <h2 class="thankyou-title">Terima Kasih</h2>
+          <p class="thankyou-kicker">Atas Perhatian &amp; Komitmen Tertib Presensi Anda</p>
+          <p class="thankyou-lead">
+            Mari bersama mewujudkan birokrasi Kabupaten Serang yang semakin disiplin, produktif, transparan, dan
+            berorientasi pelayanan prima melalui aplikasi <strong>SAKTI</strong>.
+          </p>
+        </div>
+
+        <div class="thankyou-pillars">
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <div class="summary-icon bg-blue-soft">
+                <span class="material-symbols-outlined" aria-hidden="true">face</span>
+              </div>
+              <span class="pillar-tag">PRESENSI AKURAT</span>
+            </div>
+            <h3>Absensi Wajah &amp; GPS</h3>
+            <p>Presensi masuk, pulang, dinas luar, serta pengajuan cuti tercatat sah langsung dari ponsel Anda.</p>
+            <a href="#slide-5" class="summary-link">Ulangi Presensi →</a>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <div class="summary-icon bg-green-soft">
+                <span class="material-symbols-outlined" aria-hidden="true">task_alt</span>
+              </div>
+              <span class="pillar-tag">KINERJA TERUKUR</span>
+            </div>
+            <h3>Output &amp; Penilaian 360°</h3>
+            <p>Input aktivitas kerja harian tervalidasi atasan dan lengkapi perilaku kerja BerAKHLAK setiap bulan.</p>
+            <a href="#slide-10" class="summary-link">Ulangi Kinerja →</a>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <div class="summary-icon bg-amber-soft">
+                <span class="material-symbols-outlined" aria-hidden="true">account_balance_wallet</span>
+              </div>
+              <span class="pillar-tag">TRANSPARANSI TPP</span>
+            </div>
+            <h3>Rekap &amp; Capaian TPP</h3>
+            <p>Pantau statistik kehadiran, kalender rekap presensi, dan simulasi capaian TPP secara real-time.</p>
+            <a href="#slide-12" class="summary-link">Ulangi Profil &amp; TPP →</a>
+          </article>
+        </div>
+
+        <div class="closing-footer thankyou-footer">
+          <div class="help-banner">
+            <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+            <div>
+              <strong>Butuh bantuan kendala akun, lokasi GPS, atau status presensi?</strong>
+              <p>Akses menu <strong>Helpdesk</strong> pada halaman Profil atau hubungi <em>Admin Perangkat Daerah</em>
+                masing-masing.</p>
+            </div>
+          </div>
+          <div class="thankyou-cta-group">
+            <a href="#slide-3" class="secondary-cta">
+              <span class="material-symbols-outlined" aria-hidden="true">install_mobile</span>
+              <span>Play Store</span>
+            </a>
+            <a href="#slide-1" class="primary-cta">
+              <span class="material-symbols-outlined" aria-hidden="true">replay</span>
+              <span>Kembali ke Awal</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js?v=3"></script>
+</body>
+
+</html>
